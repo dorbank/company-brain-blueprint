@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+server/demo.db
+audit.jsonl
+.env
+.pytest_cache/
